@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "servicesAdults": "Adults",
+    "servicesKids": "Kids",
+    "wedding": "Wedding Dance",
+    "pricing": "Pricing",
+    "schedule": "Schedule",
+    "contact": "Contact",
+    "book": "Book Now",
+    "switchLang": "RO"
+  },
+  "hero": {
+    "tagline": "Art In Human Form",
+    "subtitle": "Discover the joy of dance within a community that becomes your family. Classes for all ages and levels.",
+    "ctaPrimary": "Book a Class",
+    "ctaSecondary": "Explore Services",
+    "scrollHint": "Scroll down"
+  },
+  "stats": {
+    "members": "Active Members",
+    "classes": "Classes per Week",
+    "years": "Years of Experience",
+    "instructors": "Certified Instructors"
+  },
+  "services": {
+    "sectionLabel": "Our Services",
+    "sectionTitle": "What We Offer",
+    "sectionSubtitle": "From young children to adults, we have the perfect program for you.",
+    "learnMore": "Learn More",
+    "adults": {
+      "title": "Adult Classes",
+      "description": "Dance classes for adults at all levels — from beginners to advanced. Discover diverse styles in a friendly and motivating environment.",
+      "feature1": "All levels",
+      "feature2": "Multiple styles",
+      "feature3": "Certified instructors"
+    },
+    "kids": {
+      "title": "Kids Classes",
+      "description": "Special programs for children combining movement, creativity and fun. Classes for all ages, from 3 years and up.",
+      "feature1": "From age 3",
+      "feature2": "Educational approach",
+      "feature3": "Safe & fun environment"
+    },
+    "wedding": {
+      "title": "Wedding Dance",
+      "description": "Personalized choreography for the bride and groom's first dance. We transform your special moment into an unforgettable memory.",
+      "feature1": "Fully personalized",
+      "feature2": "Your own pace",
+      "feature3": "Eternal memory"
+    }
+  },
+  "about": {
+    "sectionLabel": "About Us",
+    "sectionTitle": "A Family, Not Just a Studio",
+    "paragraph1": "At Chatelier Studio we have created not just a beautiful community but a true family, where we share the same values, principles and beliefs about sport, movement and fun.",
+    "paragraph2": "Regardless of your level or age, our community is like a playground for all lovers of movement and rhythm. From the youngest to the oldest, we come together to share the joy of dance.",
+    "cta": "Meet the Team",
+    "value1Title": "Community",
+    "value1Desc": "A family united by the passion for dance",
+    "value2Title": "Quality",
+    "value2Desc": "Certified instructors, high standards",
+    "value3Title": "Joy",
+    "value3Desc": "Every class is an unforgettable experience"
+  },
+  "wedding": {
+    "hero": {
+      "label": "Wedding Dance",
+      "title": "Your First Dance",
+      "subtitle": "The Most Special Moment",
+      "description": "We transform your first dance together into an unforgettable memory. Personalized choreography, at your pace, to your music."
+    },
+    "why": {
+      "title": "Why Chatelier?",
+      "point1Title": "Total Personalization",
+      "point1Desc": "Every choreography is created especially for you, reflecting your love story.",
+      "point2Title": "Flexibility",
+      "point2Desc": "We schedule sessions at your convenience. We work at your pace, without pressure.",
+      "point3Title": "Experience",
+      "point3Desc": "Hundreds of happy couples who danced joyfully in front of their guests."
+    },
+    "process": {
+      "title": "How It Works",
+      "step1": "Free consultation",
+      "step1Desc": "We discuss your preferred music, desired style and number of sessions.",
+      "step2": "Personalized choreography",
+      "step2Desc": "We create a unique choreography based on your preferences.",
+      "step3": "Practice and perfection",
+      "step3Desc": "Regular sessions until you feel perfectly prepared.",
+      "step4": "The big day",
+      "step4Desc": "Dance with confidence and elegance in front of everyone."
+    },
+    "cta": "Book Your Free Consultation"
+  },
+  "adultsPage": {
+    "hero": {
+      "label": "Adult Services",
+      "title": "Dance for Adults",
+      "subtitle": "Any Level, Any Age",
+      "description": "Whether you're taking your first step or have been dancing for years, we have the right class for you. Discover the passion for dance in a lively and friendly environment."
+    },
+    "styles": {
+      "title": "Dance Styles",
+      "latin": "Latin Dance",
+      "latinDesc": "Salsa, Bachata, Cumbia — hot rhythms for everyone.",
+      "ballroom": "Ballroom Dance",
+      "ballroomDesc": "Waltz, Tango, Foxtrot — elegance and grace.",
+      "contemporary": "Contemporary Dance",
+      "contemporaryDesc": "Free expression, creativity, authentic movement.",
+      "fitness": "Dance Fitness",
+      "fitnessDesc": "Zumba and energetic classes for a healthy body."
+    },
+    "schedule": "View Schedule"
+  },
+  "kidsPage": {
+    "hero": {
+      "label": "Kids Services",
+      "title": "Dance for Kids",
+      "subtitle": "Movement, Creativity, Fun",
+      "description": "Our kids programs combine dance technique with play and creativity, creating an educational and entertaining experience."
+    },
+    "classes": "Our Classes",
+    "instructors": "Our Instructors",
+    "enroll": "Enroll Now"
+  },
+  "pricing": {
+    "sectionLabel": "Pricing",
+    "sectionTitle": "Choose Your Plan",
+    "sectionSubtitle": "Transparent pricing, no surprises. Choose the package that suits you.",
+    "popular": "Most Popular",
+    "cta": "Choose Plan",
+    "trial": "Trial Class",
+    "trialDesc": "Try for free, no commitment.",
+    "perMonth": "/month",
+    "free": "Free",
+    "contact": "Contact us for corporate or group packages."
+  },
+  "schedule": {
+    "hero": {
+      "label": "Schedule",
+      "title": "Book a Session",
+      "subtitle": "Come Have Fun with Us",
+      "description": "Book a session and discover the joy of dance. We'll find the right class for you together."
+    },
+    "book": "Book Now",
+    "cancel": {
+      "title": "Cancel Reservation",
+      "desc": "If you made a mistake in your booking or won't be attending, please help us and cancel your reservation!"
+    }
+  },
+  "contact": {
+    "hero": {
+      "label": "Contact",
+      "title": "Contact Us",
+      "subtitle": "We're Here for You",
+      "description": "To provide you with as much information about our services as possible, don't hesitate to contact us."
+    },
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Hours",
+    "findUs": "Find Us",
+    "callUs": "Call Us",
+    "emailUs": "Send Email",
+    "followUs": "Follow Us",
+    "form": {
+      "title": "Send a Message",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone (optional)",
+      "message": "Your Message",
+      "messagePlaceholder": "Tell us how we can help you...",
+      "submit": "Send Message",
+      "success": "Message sent! We'll contact you soon.",
+      "service": "Service of Interest",
+      "selectService": "Choose a service"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "label": "About Us",
+      "title": "Our Story",
+      "subtitle": "Passion, Community, Dance",
+      "description": "Chatelier Studio was born from the love of dance and the desire to create a space where everyone feels welcome, regardless of age or level."
+    },
+    "story": {
+      "title": "How We Started",
+      "p1": "At Chatelier Studio we have created not just a beautiful community but a true family, where we share the same values, principles and beliefs about sport, movement and fun.",
+      "p2": "Regardless of your level or age, our community is like a playground for all lovers of movement and rhythm. From the youngest to the oldest, we come together to share the joy of dance.",
+      "p3": "By improving our skills and building strong bonds through art, Chatelier has become more than a studio — it is a place where art takes human form."
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "Passionate instructors dedicated to your growth"
+    },
+    "values": {
+      "title": "Our Values"
+    }
+  },
+  "footer": {
+    "tagline": "Art In Human Form",
+    "links": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cookies": "Cookie Policy"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "bookNow": "Book Now",
+    "contactUs": "Contact Us",
+    "backHome": "Back to Home",
+    "seeAll": "See All",
+    "loading": "Loading...",
+    "close": "Close"
+  }
+}

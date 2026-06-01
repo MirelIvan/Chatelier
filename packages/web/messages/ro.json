@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "about": "Despre Noi",
+    "services": "Servicii",
+    "servicesAdults": "Adulți",
+    "servicesKids": "Copii",
+    "wedding": "Dansul Mirilor",
+    "pricing": "Prețuri",
+    "schedule": "Program",
+    "contact": "Contact",
+    "book": "Rezervă",
+    "switchLang": "EN"
+  },
+  "hero": {
+    "tagline": "Arta în formă umană",
+    "subtitle": "Descoperă bucuria dansului alături de o comunitate care îți devine familie. Clase pentru toate vârstele și nivelurile.",
+    "ctaPrimary": "Rezervă o Clasă",
+    "ctaSecondary": "Descoperă Serviciile",
+    "scrollHint": "Derulează în jos"
+  },
+  "stats": {
+    "members": "Membri Activi",
+    "classes": "Clase pe Săptămână",
+    "years": "Ani de Experiență",
+    "instructors": "Instructori Certificați"
+  },
+  "services": {
+    "sectionLabel": "Serviciile Noastre",
+    "sectionTitle": "Ce Oferim",
+    "sectionSubtitle": "De la copii mici la adulți, avem programul perfect pentru tine.",
+    "learnMore": "Află Mai Mult",
+    "adults": {
+      "title": "Clase Adulți",
+      "description": "Cursuri de dans pentru adulți la toate nivelurile — de la începători la avansați. Descoperă stiluri diverse într-un mediu prietenos și motivant.",
+      "feature1": "Toate nivelurile",
+      "feature2": "Stiluri multiple",
+      "feature3": "Instructori certificați"
+    },
+    "kids": {
+      "title": "Clase Copii",
+      "description": "Programe speciale pentru copii care combină mișcarea, creativitatea și distracția. Clase pentru toate vârstele, de la 3 ani în sus.",
+      "feature1": "De la 3 ani",
+      "feature2": "Abordare educativă",
+      "feature3": "Mediu sigur și fun"
+    },
+    "wedding": {
+      "title": "Dansul Mirilor",
+      "description": "Coregrafie personalizată pentru primul dans al mirilor. Transformăm momentul vostru special într-o amintire de neuitat.",
+      "feature1": "Personalizat",
+      "feature2": "Ritm propriu",
+      "feature3": "Amintire eternă"
+    }
+  },
+  "about": {
+    "sectionLabel": "Despre Noi",
+    "sectionTitle": "O Familie, Nu Doar un Studio",
+    "paragraph1": "În cadrul Chatelier Studio am creat nu doar o frumoasă comunitate ci o adevărată familie, unde împărtășim aceleași valori, principii și credințe despre sport, mișcare și voie bună.",
+    "paragraph2": "Indiferent de nivelul de pregătire sau vârsta avută, comunitatea noastră este ca un teren de joacă pentru toți pasionații de mișcare și ritm. De la cei mai mici la cei mai mari ne adunăm împreună pentru a împărtăși din bucuria dansului.",
+    "cta": "Cunoaște Echipa",
+    "value1Title": "Comunitate",
+    "value1Desc": "O familie unită de pasiunea pentru dans",
+    "value2Title": "Calitate",
+    "value2Desc": "Instructori certificați, standarde înalte",
+    "value3Title": "Bucurie",
+    "value3Desc": "Fiecare clasă e o experiență de neuitat"
+  },
+  "wedding": {
+    "hero": {
+      "label": "Dansul Mirilor",
+      "title": "Primul Vostru Dans",
+      "subtitle": "Cel Mai Special Moment",
+      "description": "Transformăm primul vostru dans împreună într-o amintire de neuitat. Coregrafie personalizată, la ritmul vostru, pe muzica voastră."
+    },
+    "why": {
+      "title": "De Ce Chatelier?",
+      "point1Title": "Personalizare Totală",
+      "point1Desc": "Fiecare coregrafie este creată special pentru voi, reflectând povestea voastră de dragoste.",
+      "point2Title": "Flexibilitate",
+      "point2Desc": "Programăm sesiunile la convenabilul vostru. Lucrăm în ritmul vostru, fără presiune.",
+      "point3Title": "Experiență",
+      "point3Desc": "Sute de cupluri fericite care au dansat cu bucurie în fața invitaților lor."
+    },
+    "process": {
+      "title": "Cum Funcționează",
+      "step1": "Consultație gratuită",
+      "step1Desc": "Discutăm despre muzica preferată, stilul dorit și numărul de sesiuni.",
+      "step2": "Coregrafie personalizată",
+      "step2Desc": "Creăm o coregrafie unică bazată pe preferințele voastre.",
+      "step3": "Repetare și perfecționare",
+      "step3Desc": "Sesiuni regulate până când vă simțiți perfect pregătiți.",
+      "step4": "Ziua cea mare",
+      "step4Desc": "Dansați cu încredere și eleganță în fața tuturor."
+    },
+    "cta": "Programează Consultația Gratuită"
+  },
+  "adultsPage": {
+    "hero": {
+      "label": "Servicii Adulți",
+      "title": "Dans pentru Adulți",
+      "subtitle": "La Orice Nivel, La Orice Vârstă",
+      "description": "Fie că ești la primul pas sau dansezi de ani de zile, avem clasa potrivită pentru tine. Descoperă pasiunea pentru dans într-un mediu însuflețit și prietenos."
+    },
+    "styles": {
+      "title": "Stiluri de Dans",
+      "latin": "Dans Latin",
+      "latinDesc": "Salsa, Bachata, Cumbia — ritmuri fierbinți pentru toți.",
+      "ballroom": "Dans de Salon",
+      "ballroomDesc": "Vals, Tango, Foxtrot — eleganță și grație.",
+      "contemporary": "Dans Contemporan",
+      "contemporaryDesc": "Expresie liberă, creativitate, mișcare autentică.",
+      "fitness": "Dans Fitness",
+      "fitnessDesc": "Zumba și clase energice pentru un corp sănătos."
+    },
+    "schedule": "Vezi Programul"
+  },
+  "kidsPage": {
+    "hero": {
+      "label": "Servicii Copii",
+      "title": "Dans pentru Copii",
+      "subtitle": "Mișcare, Creativitate, Distracție",
+      "description": "Programele noastre pentru copii combină tehnica dansului cu joacă și creativitate, creând o experiență educativă și distractivă."
+    },
+    "classes": "Clasele Noastre",
+    "instructors": "Instructorii Noștri",
+    "enroll": "Înscrie Acum"
+  },
+  "pricing": {
+    "sectionLabel": "Prețuri",
+    "sectionTitle": "Alege Planul Tău",
+    "sectionSubtitle": "Prețuri transparente, fără surprize. Alege pachetul care ți se potrivește.",
+    "popular": "Cel Mai Popular",
+    "cta": "Alege Planul",
+    "trial": "Clasă de Probă",
+    "trialDesc": "Încearcă gratuit, fără angajament.",
+    "perMonth": "/lună",
+    "free": "Gratuit",
+    "contact": "Contactați-ne pentru pachete corporate sau grupuri."
+  },
+  "schedule": {
+    "hero": {
+      "label": "Program",
+      "title": "Rezervă o Ședință",
+      "subtitle": "Hai Să Te Distrezi cu Noi",
+      "description": "Rezervă o ședință și descoperă bucuria dansului. Alegem împreună clasa potrivită pentru tine."
+    },
+    "book": "Rezervă Acum",
+    "cancel": {
+      "title": "Anulează Rezervarea",
+      "desc": "Dacă ai greșit rezervarea sau nu te mai prezinți, ajută-ne și anulează rezervarea!"
+    }
+  },
+  "contact": {
+    "hero": {
+      "label": "Contact",
+      "title": "Contactează-ne",
+      "subtitle": "Suntem Aici pentru Tine",
+      "description": "Pentru a-ți putea oferi cât mai multe informații despre serviciile noastre, nu ezita să ne contactezi."
+    },
+    "address": "Adresă",
+    "phone": "Telefon",
+    "email": "Email",
+    "hours": "Program",
+    "findUs": "Găsește-ne",
+    "callUs": "Sună-ne",
+    "emailUs": "Trimite Email",
+    "followUs": "Urmărește-ne",
+    "form": {
+      "title": "Trimite un Mesaj",
+      "name": "Nume Complet",
+      "email": "Adresă Email",
+      "phone": "Telefon (opțional)",
+      "message": "Mesajul tău",
+      "messagePlaceholder": "Spune-ne cum te putem ajuta...",
+      "submit": "Trimite Mesajul",
+      "success": "Mesaj trimis! Te vom contacta în curând.",
+      "service": "Serviciu de Interes",
+      "selectService": "Alege un serviciu"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "label": "Despre Noi",
+      "title": "Povestea Noastră",
+      "subtitle": "Pasiune, Comunitate, Dans",
+      "description": "Chatelier Studio s-a născut din dragostea pentru dans și dorința de a crea un spațiu în care fiecare om să se simtă binevenit, indiferent de vârstă sau nivel."
+    },
+    "story": {
+      "title": "Cum Am Început",
+      "p1": "În cadrul Chatelier Studio am creat nu doar o frumoasă comunitate ci o adevărată familie, unde împărtășim aceleași valori, principii și credințe despre sport, mișcare și voie bună.",
+      "p2": "Indiferent de nivelul de pregătire sau vârsta avută, comunitatea noastră este ca un teren de joacă pentru toți pasionații de mișcare și ritm. De la cei mai mici la cei mai mari ne adunăm împreună pentru a împărtăși din bucuria dansului și nu numai.",
+      "p3": "Reușind să ne îmbunătățim abilitățile și construind legături puternice prin intermediul artei, Chatelier a devenit mai mult decât un studio — este un loc în care arta ia formă umană."
+    },
+    "team": {
+      "title": "Echipa Noastră",
+      "subtitle": "Instructori pasionați dedicați creșterii tale"
+    },
+    "values": {
+      "title": "Valorile Noastre"
+    }
+  },
+  "footer": {
+    "tagline": "Arta în formă umană",
+    "links": "Link-uri Rapide",
+    "services": "Servicii",
+    "contact": "Contact",
+    "rights": "Toate drepturile rezervate",
+    "privacy": "Politică de Confidențialitate",
+    "terms": "Termeni și Condiții",
+    "cookies": "Politică Cookies"
+  },
+  "common": {
+    "learnMore": "Află Mai Mult",
+    "bookNow": "Rezervă Acum",
+    "contactUs": "Contactează-ne",
+    "backHome": "Înapoi Acasă",
+    "seeAll": "Vezi Tot",
+    "loading": "Se încarcă...",
+    "close": "Închide"
+  }
+}

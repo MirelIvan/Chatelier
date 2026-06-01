@@ -1,0 +1,11 @@
+{
+  "name": "chatelier",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev:web": "npm run dev -w @chatelier/web",
+    "dev:mobile": "npm run start -w @chatelier/mobile",
+    "build:web": "npm run build -w @chatelier/web",
+    "build": "npm run build -w @chatelier/web"
+  }
+}
